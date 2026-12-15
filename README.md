@@ -81,7 +81,7 @@
 <h3 align="center">Let's Talk?</h3>
 <div align="center">
   <a href="https://linkedin.com/in/frank0027" target="_blank"><img src="assets/linkedin.svg" alt="LinkedIn" width="48" height="48"></a>
-  <a href="mailto:contact@zobercito.dev"><img src="assets/email.svg" alt="Email" width="48" height="48"></a>
+  <a href="mailto:francisco@zobercito.dev"><img src="assets/email.svg" alt="Email" width="48" height="48"></a>
 </div>
 
 <div align="center">
