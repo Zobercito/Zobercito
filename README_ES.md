@@ -14,6 +14,12 @@
   <img src="assets/location_ES.svg" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/Zobercito/Adopty">Adopty</a> ·
+  <a href="https://github.com/Zobercito/apppurge">apppurge</a> ·
+  <a href="https://www.zobercito.dev/">Portafolio</a>
+</p>
+
 ---
 
 <h3 align="center">Lo que construyo</h3>
